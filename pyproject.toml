@@ -1,0 +1,20 @@
+[project]
+name = "vipm-descr-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Martin Noehrer", email = "martin.noehrer@vatubulars.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.1",
+    "marko>=2.2.1",
+]
+
+[project.scripts]
+vipm-descr-converter = "vipm_descr_converter.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.10,<0.10.0"]
+build-backend = "uv_build"
